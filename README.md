@@ -10,17 +10,6 @@ The paper has been accepted by **TNNLS** (IEEE Transactions on Neural Networks a
 
 ---
 
-## 🚀 Key Innovations
-
-The core of IML-Spikeformer is the **Input-aware Multi-Level Spike (IMLS) firing mechanism**, which resolves key challenges in applying Spiking Neural Networks (SNNs) to complex, large-scale tasks.
-
-| Innovation | Benefit |
-| :--- | :--- |
-| **IMLS Mechanism** | Simulates multi-timestep spike firing within a single timestep, enabling **efficient training** without the high computational overhead typically associated with multi-timestep SNNs. |
-| **Spike-Driven Inference** | Guarantees **pure spike-driven computation** during inference, leading to superior energy efficiency on neuromorphic hardware. |
-| **HD-RepSSA** | A specialized Reparameterized Spiking Self-Attention module that captures multi-scale temporal dependencies in speech signals with enhanced precision. |
-
----
 
 
 ## ⚙️ Installation
