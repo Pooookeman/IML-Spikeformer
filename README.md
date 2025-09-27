@@ -4,7 +4,7 @@
 
 This repository provides the official implementation of **IML-Spikeformer**, a novel spiking Transformer architecture specifically designed for large-scale speech processing tasks. This work is significant as it marks the **first** successful application of a spiking Transformer architecture to large-scale speech processing.
 
-The paper has been published in **TNNLS** (IEEE Transactions on Neural Networks and Learning Systems).
+The paper has been accepted by **TNNLS** (IEEE Transactions on Neural Networks and Learning Systems).
 
 * **[Paper on arXiv: 2507.07396](https://arxiv.org/abs/2507.07396)**
 
